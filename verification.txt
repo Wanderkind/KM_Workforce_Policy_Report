@@ -1,0 +1,6 @@
+Public reproduction check (v3, 2026-11-30)
+- All seven retained KOSIS table bodies (result[0]) are identical to the supplied original response bodies.
+- Sanitized input files were used to execute analysis.py successfully.
+- All generated CSV, JSON and LaTeX table fragments were byte-identical to the v3 numerical artifacts in the working folder.
+- Original model source changed only in input/output paths; v3 analysis changed only in plotting font selection.
+- Scope: supplied data reproducibility, not independent full official-source retrieval or clinical validation.
