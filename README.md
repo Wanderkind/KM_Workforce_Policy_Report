@@ -9,6 +9,7 @@
 - `analysis.py`: v3 재분석 코드. 입학정원 747명 기준, 순이탈계수 재보정, Shapley 분해, 수요 민감도, 정원별·평가연도별 손실 비교, 지역 기준 배분을 계산한다. 글꼴 경로를 Windows/Linux에서 사용할 수 있도록 조정하였다.
 - `generated/`: 전체 정량 계산 결과(CSV, JSON), 표의 LaTeX 조각 및 그림 PDF. `results_bundle.json`과 `regional_2024.csv`는 초기 모형 재현 결과이며, `summary.json`, `national_results.csv`, `region_results.csv`, `age_utilization.csv`와 표·그림은 v3 결과이다.
 - `figures_png/`: 보고서 그래프 여섯 개의 PNG 변환본.
+- [`calculation_methods.pdf`](calculation_methods.pdf) / [`calculation_methods.tex`](calculation_methods.tex): 계산 과정과 수식, 모수, 재현 절차를 설명한 별도 문서. XeLaTeX로 컴파일할 수 있다.
 - `verification.txt`, `SHA256SUMS.txt`: 재실행 확인 및 파일 무결성 확인 자료.
 
 ## 재현 방법
